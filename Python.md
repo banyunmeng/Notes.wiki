@@ -3,7 +3,7 @@ from datetime import datetime
 
 print datetime.fromtimestamp(1346236702)
 
-// 2012-08-29 11:38:22
+-> 2012-08-29 11:38:22
 
 from datetime import datetime
 
@@ -14,3 +14,9 @@ dt = datetime.fromtimestamp(1346236702)
 print time.mktime(dt.timetuple())
 
 ->1346236702.0`
+>>> from datetime import datetime
+>>> datetime.now()
+datetime.datetime(2016, 7, 21, 11, 26, 22, 328196)
+>>> from datetime import timedelta
+>>> datetime.now()-timedelta(days=90)
+datetime.datetime(2016, 4, 22, 11, 29, 13, 634349)
