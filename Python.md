@@ -4,7 +4,7 @@ from datetime import datetime
 print datetime.fromtimestamp(1346236702)
 
 -> 2012-08-29 11:38:22
-
+============
 from datetime import datetime
 
 import time
@@ -26,3 +26,12 @@ from datetime import timedelta
 datetime.now()-timedelta(days=90)
 
 ->datetime.datetime(2016, 4, 22, 11, 29, 13, 634349)
+
+================
+string to datetime
+
+d = datetime.datetime.strptime(cutover_time, "%Y-%m-%d %H:%M:%S")
+
+datetime to timestamp
+
+cutover_timestamp = int(mktime(d.timetuple()))
