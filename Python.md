@@ -35,3 +35,9 @@ d = datetime.datetime.strptime(cutover_time, "%Y-%m-%d %H:%M:%S")
 datetime to timestamp
 
 cutover_timestamp = int(mktime(d.timetuple()))
+
+
+===========
+timestamp to date
+datetime.datetime.fromtimestamp(
+        1234567).strftime('%Y-%m-%d %H:%M:%S')
